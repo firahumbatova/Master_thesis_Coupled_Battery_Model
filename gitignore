@@ -1,0 +1,25 @@
+# MATLAB autosave and backup files
+*.asv
+*.m~
+*.autosave
+
+# Compiled MATLAB files
+*.mex*
+*.p
+
+# Simulink cache and generated code
+*.slxc
+slprj/
+*.slx.r20*
+*.mdl.r20*
+*_grt_rtw/
+*_ert_rtw/
+codegen/
+
+# Simulink Test / project temp files
+*.mldatx
+resources/project/
+
+# OS files
+.DS_Store
+Thumbs.db
